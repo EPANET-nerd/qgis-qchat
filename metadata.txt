@@ -1,0 +1,9 @@
+[general]
+name=QChat
+qgisMinimumVersion=3.22
+description=Natural language QGIS assistant powered by local Ollama LLMs
+version=0.1
+author=Mark Wilson
+email=AccuModelTech@gmail.com
+about=Chat with any local Ollama model to manage layers, query features, run geoprocessing, and generate PyQGIS code — with an approval step before any action is executed.
+experimental=True
